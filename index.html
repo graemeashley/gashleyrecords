@@ -249,6 +249,10 @@ footer .links a:hover{color:var(--paper);border-color:var(--orange2)}
 .ribbon .rc img,.ribbon .rc i{width:36px;height:36px;border-radius:2px;object-fit:cover;flex:none;background:#3d2a1b}
 .ribbon .rc b{font-weight:600}.ribbon .rc span{opacity:.7}
 .ribbon .rc:hover b{color:var(--orange)}
+.ribbon .rbtn{flex:none;width:44px;border:0;border-left:1px solid rgba(239,230,211,.15);background:#2b1d12;color:#efe6d3;font-size:20px;line-height:1;cursor:pointer}
+.ribbon .rbtn:hover{color:var(--orange)}
+.ribbon .rbtn:disabled{opacity:.3;cursor:default}
+@media(hover:none){.ribbon .rbtn{display:none}}
 </style>
 </head>
 <body>
@@ -261,6 +265,7 @@ footer .links a:hover{color:var(--paper);border-color:var(--orange2)}
 <div class="ribbon" id="ribbon" hidden>
   <a class="tag" href="#newcops">New Cops</a>
   <div class="track"><div class="run" id="ribbonrun"></div></div>
+  <button class="rbtn" id="rprev" type="button" aria-label="Scroll New Cops left">&#8249;</button><button class="rbtn" id="rnext" type="button" aria-label="Scroll New Cops right">&#8250;</button>
 </div>
 
 <header class="hero band" id="top">
@@ -549,7 +554,11 @@ const draw=list=>{
 const ribbon=list=>{const run=document.getElementById('ribbonrun');if(!run)return;
   const one=list.map(r=>{const img=typeof r.img==='string'&&r.img.startsWith('https://i.discogs.com/')?`<img src="${esc(r.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(document.createElement('i'))">`:'<i></i>';const href=typeof r.url==='string'&&r.url.startsWith('https://www.discogs.com/')?r.url:COLL;
     return `<a class="rc" href="${esc(href)}" target="_blank" rel="noopener">${img}<b>${esc(r.artist)}</b><span>${esc(r.title)}</span></a>`}).join('');
-  run.innerHTML=one;document.getElementById('ribbon').hidden=false};
+  run.innerHTML=one;document.getElementById('ribbon').hidden=false;
+  const tr=run.parentElement,pv=document.getElementById('rprev'),nx=document.getElementById('rnext');
+  const upd=()=>{pv.disabled=tr.scrollLeft<=2;nx.disabled=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-2};
+  pv.onclick=()=>tr.scrollBy({left:-tr.clientWidth*.8,behavior:'smooth'});nx.onclick=()=>tr.scrollBy({left:tr.clientWidth*.8,behavior:'smooth'});
+  tr.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()};
 const status=msg=>{note.textContent=msg+' ';const a=document.createElement('a');a.href=COLL;a.target='_blank';a.rel='noopener';a.textContent='See the full collection on Discogs';note.append(a)};
 row.innerHTML=Array.from({length:6},()=>'<div class="nc nc-wait" aria-hidden="true"><div class="art"><i></i></div><b>&nbsp;</b><div class="ti">&nbsp;</div></div>').join('');
 const getJSON=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(j=>Array.isArray(j.records)&&j.records.length?j:Promise.reject('empty'));
