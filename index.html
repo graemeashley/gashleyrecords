@@ -64,8 +64,12 @@ nav .links a:hover{color:var(--ink);border-color:var(--orange)}
 .hero .btn:hover{background:var(--greenink);color:var(--green);border-color:var(--greenink)}
 .hero .btn.hot{color:#fbf3e4}
 .hero .btn.hot:hover{background:var(--greenink);color:var(--green);border-color:var(--greenink)}
-.deck{position:relative;width:100%;aspect-ratio:600/540;max-height:600px}
-.deck svg{width:100%;height:100%;display:block}
+.deck{position:relative;width:100%;max-width:520px;justify-self:end;padding:0 0 28px 0}
+.heroshot{margin:0}
+.heroshot img{display:block;width:100%;aspect-ratio:4/5;max-height:640px;object-fit:cover;border-radius:4px;box-shadow:0 24px 48px -20px rgba(0,0,0,.45)}
+.herostripes{display:grid;gap:0;margin-top:0}
+.herostripes span{display:block;height:8px;background:#d4a03a}.herostripes span+span{background:#c4521d}
+.herorec{position:absolute;left:-14%;bottom:-2%;width:44%;height:auto;display:block}
 .spin{transform-origin:360px 318px;animation:spin 7s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.spin{animation:none}html{scroll-behavior:auto}}
@@ -199,7 +203,7 @@ nav .links a:hover{color:var(--ink);border-color:var(--orange)}
 .facts dt{color:var(--soft);font-size:15px}
 .facts dd{margin:0;font-weight:500}
 .bio p{max-width:62ch;margin:0 0 18px;font-size:17px}
-.aboutpics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:36px 0 0;max-width:62ch}
+.aboutpics{display:grid;grid-template-columns:minmax(0,1fr);margin:36px 0 0;max-width:420px}
 .aboutpics figure{margin:0}
 .aboutpics img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:var(--line)}
 .aboutpics figcaption{margin-top:8px;font-size:13px;color:var(--soft)}
@@ -233,7 +237,7 @@ footer .links a:hover{color:var(--paper);border-color:var(--orange2)}
 .tkfallback{justify-self:start;margin:10px 10px 6px;font-size:14px;font-weight:500;color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--orange)}
 @media(max-width:900px){.socgrid{grid-template-columns:minmax(0,1fr)}.soctext{position:static}}
 @media(max-width:600px){.tkframe{height:560px}}
-@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.deck{max-width:560px}.rel,.join,.aboutgrid,.mapcols{grid-template-columns:minmax(0,1fr)}.sleeve{max-width:440px}.picks{grid-template-columns:repeat(2,minmax(0,1fr))}.pick:nth-child(2){border-right:0}.pick:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.deck{max-width:440px;justify-self:center;margin-left:10%}.herorec{left:-10%;width:40%}.rel,.join,.aboutgrid,.mapcols{grid-template-columns:minmax(0,1fr)}.sleeve{max-width:440px}.picks{grid-template-columns:repeat(2,minmax(0,1fr))}.pick:nth-child(2){border-right:0}.pick:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 @media(max-width:600px){nav .links{width:100%;overflow-x:auto;flex-wrap:nowrap}nav .links a{flex:none}.nowbar{grid-template-columns:minmax(0,1fr)}.nowbar div{border-right:0;border-bottom:1px solid var(--line)}.mix{grid-template-columns:72px minmax(0,1fr) auto;gap:16px}.cover{width:72px;height:72px}.play{width:50px;height:50px}.picks{grid-template-columns:minmax(0,1fr)}.pick{border-right:0;border-bottom:1px solid var(--line)}.addrec{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pin{min-width:22px;height:22px;font-size:11px}}
 </style>
 </head>
@@ -254,16 +258,11 @@ footer .links a:hover{color:var(--paper);border-color:var(--orange2)}
       <a class="btn" href="#newcops">See New Cops</a>
     </div>
   </div>
-  <div class="deck" aria-label="A record spinning in front of a walnut-panelled wall and an orange sun">
-    <svg viewBox="0 0 600 540" preserveAspectRatio="xMidYMid meet" role="img">
-      <defs>
-        <pattern id="slats" width="26" height="10" patternUnits="userSpaceOnUse"><rect width="26" height="10" fill="#5a3920"/><rect width="1.5" height="10" fill="#3a2414"/><rect x="13" width="1" height="10" fill="#6b4529" opacity=".7"/></pattern>
-        <path id="ring" d="M360 318 m-50 0 a50 50 0 1 1 100 0 a50 50 0 1 1 -100 0"/>
-        <clipPath id="panel"><rect x="0" y="0" width="470" height="420"/></clipPath>
-      </defs>
-      <rect x="0" y="0" width="470" height="420" fill="url(#slats)"/>
-      <g clip-path="url(#panel)"><circle cx="150" cy="196" r="96" fill="#c4521d"/><rect x="0" y="230" width="470" height="190" fill="#3a2414" opacity=".55"/></g>
-      <rect x="0" y="420" width="470" height="8" fill="#d4a03a"/><rect x="0" y="428" width="470" height="8" fill="#c4521d"/>
+  <div class="deck">
+    <figure class="heroshot"><img src="img/decks.jpg" alt="Graeme Ashley digging through a record behind two Technics turntables on a rooftop overlooking LA" style="object-position:50% 60%"></figure>
+    <div class="herostripes" aria-hidden="true"><span></span><span></span></div>
+    <svg class="herorec" viewBox="140 98 450 450" aria-hidden="true">
+      <defs><path id="ring" d="M360 318 m-50 0 a50 50 0 1 1 100 0 a50 50 0 1 1 -100 0"/></defs>
       <circle cx="372" cy="330" r="214" fill="#000" opacity=".25"/>
       <circle cx="360" cy="318" r="214" fill="#15120d"/>
       <g class="spin">
@@ -357,7 +356,6 @@ footer .links a:hover{color:var(--paper);border-color:var(--orange2)}
       <p>What I care about most is bringing great music to people. Helping someone discover a record they didn't know they loved is my favorite part of all of this.</p>
       <p>This is where my music lives: mixes, original music, and everything I'm digging into. A place for discovery and appreciation.</p>
       <div class="aboutpics">
-        <figure><img src="img/decks.jpg" alt="Graeme Ashley digging through a record behind two turntables on a rooftop in LA" loading="lazy" style="object-position:50% 62%"></figure>
         <figure><img src="img/haul.jpg" alt="Graeme Ashley sitting in a car trunk packed with crates and boxes of records" loading="lazy" style="object-position:50% 55%"></figure>
       </div>
     </div>
