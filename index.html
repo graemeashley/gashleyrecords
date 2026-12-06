@@ -199,6 +199,10 @@ nav .links a:hover{color:var(--ink);border-color:var(--orange)}
 .facts dt{color:var(--soft);font-size:15px}
 .facts dd{margin:0;font-weight:500}
 .bio p{max-width:62ch;margin:0 0 18px;font-size:17px}
+.aboutpics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:36px 0 0;max-width:62ch}
+.aboutpics figure{margin:0}
+.aboutpics img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:var(--line)}
+.aboutpics figcaption{margin-top:8px;font-size:13px;color:var(--soft)}
 .bio .big{font:400 clamp(24px,2.6vw,32px)/1.3 "Jost",sans-serif;letter-spacing:-.01em;margin-bottom:28px}
 
 /* contact */
@@ -359,6 +363,10 @@ footer .links a:hover{color:var(--paper);border-color:var(--orange2)}
       <p>I have a vast appreciation for all types of music, and I've been collecting records since high school. Soul and boogie, Memphis rap, psychedelic rock, classic country, disco: I'm into it all.</p>
       <p>What I care about most is bringing great music to people. Helping someone discover a record they didn't know they loved is my favorite part of all of this.</p>
       <p>This is where my music lives: mixes, original music, and everything I'm digging into. A place for discovery and appreciation.</p>
+      <div class="aboutpics">
+        <figure><img src="img/decks.jpg" alt="Graeme Ashley digging through a record behind two turntables on a rooftop in LA" loading="lazy" style="object-position:50% 62%"><figcaption>On the decks</figcaption></figure>
+        <figure><img src="img/haul.jpg" alt="Graeme Ashley sitting in a car trunk packed with crates and boxes of records" loading="lazy" style="object-position:50% 55%"><figcaption>Haul day</figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
