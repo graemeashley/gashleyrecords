@@ -9,7 +9,6 @@
    "lat": 37.977,
    "lon": 23.724,
    "visited": "",
-   "note": "",
    "records": [],
    "region": "Athens",
    "address": "Ifestou 20, Monastiraki, Athens 105 55",
@@ -24,7 +23,6 @@
    "lat": 37.977,
    "lon": 23.725,
    "visited": "",
-   "note": "",
    "records": [],
    "region": "Athens",
    "address": "Agias Eleousis 5, Psiri, Athens",
@@ -39,7 +37,6 @@
    "lat": 37.9846,
    "lon": 23.7338,
    "visited": "",
-   "note": "",
    "records": [],
    "region": "Athens",
    "address": "Charilaou Trikoupi 24, Exarchia, Athens 106 79",
@@ -54,7 +51,6 @@
    "lat": 37.978,
    "lon": 23.724,
    "visited": "",
-   "note": "",
    "records": [],
    "region": "Athens",
    "address": "Ifestou 24, Monastiraki, Athens 105 55",
@@ -70,37 +66,42 @@
    "lat": 38.917,
    "lon": -77.036,
    "visited": "",
-   "note": "Deep on boogie, electro and '70s soul, from 12-inches to LPs.",
    "records": [
     {
      "artist": "Sharon Redd",
-     "title": "Sharon Redd",
-     "detail": "Prelude · 1980",
-     "url": "https://www.discogs.com/master/36906-Sharon-Redd-Sharon-Redd"
+     "title": "Redd Hott",
+     "detail": "1982 · US",
+     "url": "https://www.discogs.com/release/4574549"
     },
     {
      "artist": "The Controllers",
      "title": "Stay",
-     "detail": "MCA · 1986",
-     "url": "https://www.discogs.com/master/219146-The-Controllers-Stay"
+     "detail": "1986 · US",
+     "url": "https://www.discogs.com/release/8388322"
     },
     {
      "artist": "Connie",
      "title": "Funky Little Beat",
-     "detail": "Sunnyview · 1985",
-     "url": "https://www.discogs.com/master/44667-Connie-Funky-Little-Beat"
+     "detail": "1985 · US",
+     "url": "https://www.discogs.com/release/1293203"
+    },
+    {
+     "artist": "The Softones",
+     "title": "Hey There Lonely Girl",
+     "detail": "1975 · US",
+     "url": "https://www.discogs.com/release/2734116"
     },
     {
      "artist": "The Softones",
      "title": "The Softones",
-     "detail": "Avco · 1973",
-     "url": "https://www.discogs.com/master/707666-The-Softones-The-Softones"
+     "detail": "1973 · Japan",
+     "url": "https://www.discogs.com/release/7456849"
     },
     {
      "artist": "Cameo",
-     "title": "I Just Want To Be",
-     "detail": "Chocolate City · 1979",
-     "url": "https://www.discogs.com/master/271552-Cameo-I-Just-Want-To-Be"
+     "title": "I Just Want To Be / The Rock",
+     "detail": "1979 · US",
+     "url": "https://www.discogs.com/release/1925561"
     }
    ],
    "address": "1530 U St NW, Washington, DC 20009",
@@ -116,7 +117,6 @@
    "lat": 42.343,
    "lon": -71.122,
    "visited": "",
-   "note": "",
    "records": [],
    "address": "307 Harvard St, Brookline, MA",
    "phone": ""
@@ -131,25 +131,30 @@
    "lat": 42.358,
    "lon": -71.065,
    "visited": "",
-   "note": "Hand-picked soul, disco and Bay Area rap. Small shop, but every record counts.",
    "records": [
+    {
+     "artist": "Larry June & Jay Worthy",
+     "title": "2 P'z In A Pod",
+     "detail": "2023 · US",
+     "url": "https://www.discogs.com/release/25935403"
+    },
     {
      "artist": "Spinners",
      "title": "Spinners",
-     "detail": "Atlantic · 1973",
-     "url": "https://www.discogs.com/master/149115-Spinners-Spinners"
+     "detail": "1973 · US",
+     "url": "https://www.discogs.com/release/1105618"
     },
     {
-     "artist": "The Trammps",
-     "title": "Trammps",
-     "detail": "Golden Fleece · 1975",
-     "url": "https://www.discogs.com/master/91380-Trammps-Trammps"
+     "artist": "The Fabulous Trammps",
+     "title": "The Legendary Zing Album",
+     "detail": "1975 · US",
+     "url": "https://www.discogs.com/release/3629386"
     },
     {
      "artist": "E-40",
      "title": "Tha Hall Of Game",
-     "detail": "Jive · 1996",
-     "url": "https://www.discogs.com/master/93303-E-40-Tha-Hall-Of-Game"
+     "detail": "2022 · US",
+     "url": "https://www.discogs.com/release/21713449"
     }
    ],
    "address": "24 Joy St, Boston, MA",
@@ -165,25 +170,24 @@
    "lat": 37.776,
    "lon": -122.431,
    "visited": "",
-   "note": "Strong on jazz-funk and soul. Donald Byrd, The Blackbyrds and Isaac Hayes all came from one trip.",
    "records": [
     {
      "artist": "Donald Byrd",
      "title": "Black Byrd",
-     "detail": "Blue Note · 1973",
-     "url": "https://www.discogs.com/master/38881-Donald-Byrd-Black-Byrd"
+     "detail": "1973 · US",
+     "url": "https://www.discogs.com/release/8827446"
     },
     {
      "artist": "The Blackbyrds",
      "title": "Action",
-     "detail": "Fantasy · 1977",
-     "url": "https://www.discogs.com/master/133180-The-Blackbyrds-Action"
+     "detail": "1977 · US",
+     "url": "https://www.discogs.com/release/8723466"
     },
     {
      "artist": "Isaac Hayes",
      "title": "Hot Buttered Soul",
-     "detail": "Enterprise · 1969",
-     "url": "https://www.discogs.com/master/52968-Isaac-Hayes-Hot-Buttered-Soul"
+     "detail": "1969 · US",
+     "url": "https://www.discogs.com/release/2303600"
     }
    ],
    "address": "701 Fillmore St, San Francisco, CA 94117",
@@ -199,7 +203,6 @@
    "lat": 37.742,
    "lon": -122.495,
    "visited": "",
-   "note": "",
    "records": [],
    "address": "3614A Taraval St, San Francisco, CA 94116",
    "phone": ""
@@ -214,7 +217,6 @@
    "lat": 37.772,
    "lon": -122.433,
    "visited": "",
-   "note": "",
    "records": [],
    "address": "687 Haight St, San Francisco, CA 94117",
    "phone": ""
@@ -229,25 +231,24 @@
    "lat": 37.906,
    "lon": -122.546,
    "visited": "",
-   "note": "Soul sitting right next to country. Deniece Williams, Rose Royce and Chet Atkins in one stack.",
    "records": [
     {
      "artist": "Deniece Williams",
      "title": "My Melody",
-     "detail": "Columbia · 1981",
-     "url": "https://www.discogs.com/master/30066-Deniece-Williams-My-Melody"
+     "detail": "1981 · US",
+     "url": "https://www.discogs.com/release/1423159"
     },
     {
      "artist": "Rose Royce",
      "title": "In Full Bloom",
-     "detail": "Whitfield · 1977",
-     "url": "https://www.discogs.com/master/111756-Rose-Royce-In-Full-Bloom"
+     "detail": "1977 · US",
+     "url": "https://www.discogs.com/release/1125515"
     },
     {
      "artist": "Chet Atkins",
-     "title": "",
-     "detail": "",
-     "url": "https://www.discogs.com/search?q=Chet+Atkins&type=artist"
+     "title": "Chet Atkins At Home",
+     "detail": "1958 · US",
+     "url": "https://www.discogs.com/release/2623853"
     }
    ],
    "address": "31 Sunnyside Ave #5, Mill Valley, CA 94941",
@@ -263,7 +264,6 @@
    "lat": 38.108,
    "lon": -122.569,
    "visited": "",
-   "note": "",
    "records": [],
    "address": "1211 Grant Ave, Novato, CA 94945",
    "phone": "(415) 897-2892"
@@ -278,7 +278,6 @@
    "lat": 37.8,
    "lon": -122.408,
    "visited": "",
-   "note": "",
    "records": [],
    "address": "",
    "phone": ""
@@ -293,7 +292,6 @@
    "lat": 40.725,
    "lon": -73.984,
    "visited": "",
-   "note": "",
    "records": [],
    "address": "439 E 6th St, New York, NY 10009",
    "phone": "(212) 473-2870"
@@ -308,7 +306,6 @@
    "lat": 40.739,
    "lon": -73.993,
    "visited": "",
-   "note": "",
    "records": [],
    "address": "12 W 18th St, New York, NY 10011",
    "phone": "(212) 242-3000"
@@ -323,25 +320,48 @@
    "lat": 34.099,
    "lon": -118.329,
    "visited": "",
-   "note": "Deep on original rock pressings. Condition isn't always great, but there are tons of crates to dig through. If you want a rock record, they've probably got it.",
    "records": [
     {
      "artist": "Vanilla Fudge",
      "title": "Renaissance",
-     "detail": "ATCO · 1968",
-     "url": "https://www.discogs.com/master/66343-Vanilla-Fudge-Renaissance"
+     "detail": "1968 · US",
+     "url": "https://www.discogs.com/release/2993755"
     },
     {
      "artist": "Santana",
      "title": "Abraxas",
-     "detail": "Columbia · 1970",
-     "url": "https://www.discogs.com/master/31598-Santana-Abraxas"
+     "detail": "1970 · US",
+     "url": "https://www.discogs.com/release/6534046"
     },
     {
      "artist": "Quicksilver Messenger Service",
-     "title": "A few of their LPs",
-     "detail": "Capitol · late 60s",
-     "url": "https://www.discogs.com/artist/335811-Quicksilver-Messenger-Service"
+     "title": "Quicksilver Messenger Service",
+     "detail": "1968 · US",
+     "url": "https://www.discogs.com/release/3020865"
+    },
+    {
+     "artist": "Quicksilver Messenger Service",
+     "title": "Happy Trails",
+     "detail": "1969 · US",
+     "url": "https://www.discogs.com/release/3043498"
+    },
+    {
+     "artist": "Quicksilver",
+     "title": "Shady Grove",
+     "detail": "1969 · US",
+     "url": "https://www.discogs.com/release/1793701"
+    },
+    {
+     "artist": "Quicksilver Messenger Service",
+     "title": "Just For Love",
+     "detail": "1970 · US",
+     "url": "https://www.discogs.com/release/704176"
+    },
+    {
+     "artist": "Quicksilver",
+     "title": "What About Me",
+     "detail": "1970 · US",
+     "url": "https://www.discogs.com/release/1434005"
     }
    ],
    "address": "6408 Selma Ave, Los Angeles, CA 90028",
@@ -357,55 +377,54 @@
    "lat": 34.117,
    "lon": -118.262,
    "visited": "",
-   "note": "Soul, boogie, rock and rap all in the same crates. Bobby Bland next to 2Pac next to Love.",
    "records": [
     {
      "artist": "Bobby Bland",
      "title": "Dreamer",
-     "detail": "ABC Dunhill · 1974",
-     "url": "https://www.discogs.com/master/182740-Bobby-Bland-Dreamer"
+     "detail": "1974 · US · promo",
+     "url": "https://www.discogs.com/release/7857227"
     },
     {
      "artist": "Van Morrison",
      "title": "Astral Weeks",
-     "detail": "Warner Bros. · 1968",
-     "url": "https://www.discogs.com/master/14541-Van-Morrison-Astral-Weeks"
+     "detail": "1969 · US",
+     "url": "https://www.discogs.com/release/5330085"
     },
     {
-     "artist": "Love Unlimited Orchestra",
+     "artist": "The Love Unlimited Orchestra",
      "title": "Rhapsody In White",
-     "detail": "20th Century · 1974",
-     "url": "https://www.discogs.com/master/37581-The-Love-Unlimited-Orchestra-Arranged-Conducted-By-Barry-White-Rhapsody-In-White"
+     "detail": "1974 · France",
+     "url": "https://www.discogs.com/release/1055584"
     },
     {
      "artist": "The Deele",
      "title": "Eyes Of A Stranger",
-     "detail": "Solar · 1987",
-     "url": "https://www.discogs.com/master/166398-The-Deele-Eyes-Of-A-Stranger"
+     "detail": "1987 · US",
+     "url": "https://www.discogs.com/release/561470"
     },
     {
      "artist": "Breakwater",
-     "title": "Breakwater",
-     "detail": "Arista · 1978",
-     "url": "https://www.discogs.com/master/110469-Breakwater-Breakwater"
+     "title": "Splashdown",
+     "detail": "2003 · US",
+     "url": "https://www.discogs.com/release/2587639"
     },
     {
      "artist": "2Pac",
      "title": "Strictly 4 My N.I.G.G.A.Z...",
-     "detail": "Interscope · 1993",
-     "url": "https://www.discogs.com/master/84774-2Pac-Strictly-4-My-NIGGAZ"
+     "detail": "2018 · US",
+     "url": "https://www.discogs.com/release/11639838"
     },
     {
      "artist": "Red Hot Chili Peppers",
      "title": "Freaky Styley",
-     "detail": "EMI America · 1985",
-     "url": "https://www.discogs.com/master/19629-The-Red-Hot-Chili-Peppers-Freaky-Styley"
+     "detail": "1985 · US",
+     "url": "https://www.discogs.com/release/687169"
     },
     {
      "artist": "Love",
      "title": "Four Sail",
-     "detail": "Elektra · 1969",
-     "url": "https://www.discogs.com/master/6273-Love-Four-Sail"
+     "detail": "1969 · US",
+     "url": "https://www.discogs.com/release/4786277"
     }
    ],
    "address": "3222 Los Feliz Blvd, Los Angeles, CA 90039",
@@ -421,25 +440,24 @@
    "lat": 34.099,
    "lon": -118.335,
    "visited": "",
-   "note": "It's all first presses, in mint or near-mint condition. Come here for the copy you want to keep forever.",
    "records": [
     {
      "artist": "The Jimi Hendrix Experience",
      "title": "Electric Ladyland",
-     "detail": "Reprise · 1968 · first press",
-     "url": "https://www.discogs.com/master/24535-The-Jimi-Hendrix-Experience-Electric-Ladyland"
+     "detail": "1969 · US",
+     "url": "https://www.discogs.com/release/10119924"
     },
     {
      "artist": "One Way featuring Al Hudson",
      "title": "One Way featuring Al Hudson",
-     "detail": "MCA · 1979 · with \"You Can Do It\"",
-     "url": "https://www.discogs.com/master/122509-One-Way-Featuring-Al-Hudson-One-Way-Featuring-Al-Hudson"
+     "detail": "1979 · US",
+     "url": "https://www.discogs.com/release/3815775"
     },
     {
      "artist": "Jerry Garcia",
-     "title": "Garcia (Compliments)",
-     "detail": "Round Records · 1974 · first press",
-     "url": "https://www.discogs.com/master/250746-Jerry-Garcia-Garcia"
+     "title": "Garcia",
+     "detail": "1974 · US",
+     "url": "https://www.discogs.com/release/1007165"
     }
    ],
    "address": "6727 3/8 Hollywood Blvd, Los Angeles, CA 90028",
@@ -455,37 +473,36 @@
    "lat": 34.095,
    "lon": -118.226,
    "visited": "",
-   "note": "A record store, bar and venue in one. Everything from Dâm-Funk and Hubert Laws to the Dead, the Beatles and Madonna.",
    "records": [
     {
      "artist": "Dâm-Funk",
-     "title": "A Stones Throw LP",
-     "detail": "Stones Throw",
-     "url": "https://www.discogs.com/artist/888250"
+     "title": "Toeachizown",
+     "detail": "2010 · US",
+     "url": "https://www.discogs.com/release/2277486"
     },
     {
      "artist": "Grateful Dead",
      "title": "Steal Your Face",
-     "detail": "Grateful Dead Records · 1976",
-     "url": "https://www.discogs.com/master/18527-Grateful-Dead-Steal-Your-Face"
+     "detail": "1976 · US",
+     "url": "https://www.discogs.com/release/657340"
     },
     {
      "artist": "The Beatles",
      "title": "Rubber Soul",
-     "detail": "Capitol · original stereo pressing",
-     "url": "https://www.discogs.com/master/45526-The-Beatles-Rubber-Soul"
+     "detail": "1966 · US",
+     "url": "https://www.discogs.com/release/3022467"
     },
     {
      "artist": "Hubert Laws",
      "title": "Land Of Passion",
-     "detail": "Columbia · 1979",
-     "url": "https://www.discogs.com/master/227033-Hubert-Laws-Land-Of-Passion"
+     "detail": "1979 · US",
+     "url": "https://www.discogs.com/release/4249048"
     },
     {
      "artist": "Madonna",
      "title": "Madonna",
-     "detail": "Sire · 1983",
-     "url": "https://www.discogs.com/master/5319-Madonna-Madonna"
+     "detail": "1983 · France",
+     "url": "https://www.discogs.com/release/2550742"
     }
    ],
    "address": "1906 Cypress Ave, Los Angeles, CA 90065",
@@ -501,19 +518,18 @@
    "lat": 34.112,
    "lon": -118.19,
    "visited": "",
-   "note": "Boogie and '70s soul in the bins. The B.B. & Q. Band and Willie Hutch came home from one visit.",
    "records": [
     {
      "artist": "The B.B. & Q. Band",
      "title": "The Brooklyn, Bronx & Queens Band",
-     "detail": "Capitol · 1981",
-     "url": "https://www.discogs.com/artist/39727-The-Brooklyn-Bronx-Queens-Band"
+     "detail": "1981 · US",
+     "url": "https://www.discogs.com/release/6230820"
     },
     {
      "artist": "Willie Hutch",
      "title": "Fully Exposed",
-     "detail": "Motown · 1973",
-     "url": "https://www.discogs.com/master/138952-Willie-Hutch-Fully-Exposed"
+     "detail": "1973 · US",
+     "url": "https://www.discogs.com/release/1018492"
     }
    ],
    "address": "5810 N Figueroa St, Los Angeles, CA 90042",
@@ -529,25 +545,24 @@
    "lat": 34.111,
    "lon": -118.192,
    "visited": "",
-   "note": "So much stuff to dig through. Deep on soul, funk and boogie.",
    "records": [
     {
      "artist": "Bobby Womack",
      "title": "The Poet",
-     "detail": "Beverly Glen · 1981",
-     "url": "https://www.discogs.com/master/154559-Bobby-Womack-The-Poet"
+     "detail": "1981 · US",
+     "url": "https://www.discogs.com/release/744438"
     },
     {
      "artist": "The Gap Band",
      "title": "Early In The Morning",
-     "detail": "Total Experience · 1982",
-     "url": "https://www.discogs.com/master/132409-The-Gap-Band-Early-In-The-Morning"
+     "detail": "1982 · US",
+     "url": "https://www.discogs.com/release/1160414"
     },
     {
      "artist": "Enchantment",
-     "title": "Enchantment",
-     "detail": "Roadshow · 1976",
-     "url": "https://www.discogs.com/master/152741-Enchantment-Enchantment"
+     "title": "Once Upon A Dream",
+     "detail": "1977 · US",
+     "url": "https://www.discogs.com/release/1925545"
     }
    ],
    "address": "5506 Monte Vista St, Los Angeles, CA 90042",
@@ -563,7 +578,6 @@
    "lat": 34.12,
    "lon": -118.205,
    "visited": "",
-   "note": "",
    "records": [],
    "address": "5123 1/2 York Blvd, Los Angeles, CA 90042",
    "phone": ""
@@ -578,7 +592,6 @@
    "lat": 25.801,
    "lon": -80.199,
    "visited": "",
-   "note": "",
    "records": [],
    "address": "143 NW 23rd St, Miami, FL 33127",
    "phone": "(833) 735-5929"
@@ -593,13 +606,78 @@
    "lat": 43.781,
    "lon": 11.257,
    "visited": "",
-   "note": "Italian edits and local dance labels.",
    "records": [
     {
      "artist": "Belpaese",
-     "title": "Belpaese edits",
-     "detail": "Belpaese",
-     "url": "https://www.discogs.com/search?q=Belpaese&type=release"
+     "title": "Belpaese 001",
+     "detail": "2018 · Italy",
+     "url": "https://www.discogs.com/release/12454936"
+    },
+    {
+     "artist": "Belpaese",
+     "title": "Belpaese 002",
+     "detail": "2018 · Italy",
+     "url": "https://www.discogs.com/release/12764597"
+    },
+    {
+     "artist": "Belpaese",
+     "title": "Belpaese 003",
+     "detail": "2019 · Italy",
+     "url": "https://www.discogs.com/release/13111312"
+    },
+    {
+     "artist": "Belpaese",
+     "title": "Belpaese 004",
+     "detail": "2019 · Italy",
+     "url": "https://www.discogs.com/release/13571823"
+    },
+    {
+     "artist": "Belpaese",
+     "title": "Belpaese 005",
+     "detail": "2019 · Italy",
+     "url": "https://www.discogs.com/release/13669704"
+    },
+    {
+     "artist": "Belpaese",
+     "title": "Belpaese 006",
+     "detail": "2019 · Italy",
+     "url": "https://www.discogs.com/release/13999009"
+    },
+    {
+     "artist": "Belpaese",
+     "title": "Belpaese 007",
+     "detail": "2020 · Italy",
+     "url": "https://www.discogs.com/release/14796815"
+    },
+    {
+     "artist": "Belpaese",
+     "title": "Belpaese 008",
+     "detail": "2020 · Italy",
+     "url": "https://www.discogs.com/release/15565568"
+    },
+    {
+     "artist": "Belpaese",
+     "title": "Belpaese 009",
+     "detail": "2021 · Italy",
+     "url": "https://www.discogs.com/release/18190579"
+    },
+    {
+     "artist": "Belpaese",
+     "title": "Belpaese 010",
+     "detail": "2024 · Italy",
+     "url": "https://www.discogs.com/release/30850638"
+    },
+    {
+     "artist": "Belpaese",
+     "title": "Belpaese 011",
+     "detail": "2024 · Italy",
+     "url": "https://www.discogs.com/release/31621927"
+    },
+    {
+     "artist": "Belpaese",
+     "title": "Belpaese 012",
+     "detail": "2025 · Italy",
+     "url": "https://www.discogs.com/release/33261849"
     }
    ],
    "address": "Via San Gallo 67R, Florence 50129",
@@ -615,19 +693,24 @@
    "lat": 41.383,
    "lon": 2.165,
    "visited": "",
-   "note": "The spot for house and French touch 12-inches.",
    "records": [
     {
      "artist": "I:Cube",
      "title": "Disco Cubizm",
-     "detail": "Versatile · 1996",
-     "url": "https://www.discogs.com/master/75102-ICube-Disco-Cubizm"
+     "detail": "2000 · France",
+     "url": "https://www.discogs.com/release/1191615"
     },
     {
      "artist": "Le Knight Club",
-     "title": "",
-     "detail": "Crydamoure",
-     "url": "https://www.discogs.com/artist/3774-Le-Knight-Club"
+     "title": "Santa Claus / Holiday On Ice",
+     "detail": "1997 · France",
+     "url": "https://www.discogs.com/release/7677"
+    },
+    {
+     "artist": "Le Knight Club",
+     "title": "Troobadoor / Mirage",
+     "detail": "1998 · France",
+     "url": "https://www.discogs.com/release/7679"
     }
    ],
    "address": "Carrer de Ferlandina 39, Barcelona 08001",
@@ -643,8 +726,32 @@
    "lat": 41.384,
    "lon": 2.163,
    "visited": "",
-   "note": "",
-   "records": [],
+   "records": [
+    {
+     "artist": "TripleX",
+     "title": "Feel The Same",
+     "detail": "1999 · Netherlands",
+     "url": "https://www.discogs.com/release/490774"
+    },
+    {
+     "artist": "Monkey Bars feat. Luisa Bonilla",
+     "title": "Pass You By",
+     "detail": "2003 · US",
+     "url": "https://www.discogs.com/release/207615"
+    },
+    {
+     "artist": "Locktown feat. Alexandra Prince",
+     "title": "Alive",
+     "detail": "2007 · France",
+     "url": "https://www.discogs.com/release/902023"
+    },
+    {
+     "artist": "My Mine",
+     "title": "Hypnotic Tango",
+     "detail": "2018 · US",
+     "url": "https://www.discogs.com/release/12891280"
+    }
+   ],
    "address": "",
    "phone": ""
   }
