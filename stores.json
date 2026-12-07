@@ -84,7 +84,11 @@
      "title": "Funky Little Beat",
      "detail": "1985 · US",
      "url": "https://www.discogs.com/release/1293203"
-    },
+    }
+   ],
+   "address": "1530 U St NW, Washington, DC 20009",
+   "phone": "(202) 643-8614",
+   "more": [
     {
      "artist": "The Softones",
      "title": "The Softones",
@@ -97,9 +101,7 @@
      "detail": "1979 · US",
      "url": "https://www.discogs.com/release/1925561"
     }
-   ],
-   "address": "1530 U St NW, Washington, DC 20009",
-   "phone": "(202) 643-8614"
+   ]
   },
   {
    "id": "village-vinyl",
@@ -139,12 +141,6 @@
      "url": "https://www.discogs.com/release/1105618"
     },
     {
-     "artist": "The Fabulous Trammps",
-     "title": "The Legendary Zing Album",
-     "detail": "1975 · US",
-     "url": "https://www.discogs.com/release/3629386"
-    },
-    {
      "artist": "E-40",
      "title": "Tha Hall Of Game",
      "detail": "2022 · US",
@@ -152,7 +148,15 @@
     }
    ],
    "address": "24 Joy St, Boston, MA",
-   "phone": ""
+   "phone": "",
+   "more": [
+    {
+     "artist": "The Fabulous Trammps",
+     "title": "The Legendary Zing Album",
+     "detail": "1975 · US",
+     "url": "https://www.discogs.com/release/3629386"
+    }
+   ]
   },
   {
    "id": "originals-vinyl",
@@ -197,7 +201,14 @@
    "lat": 37.742,
    "lon": -122.495,
    "visited": "",
-   "records": [],
+   "records": [
+    {
+     "artist": "Grateful Dead",
+     "title": "The Warfield, San Francisco, CA 10/4/80",
+     "detail": "2025 · US · RSD",
+     "url": "https://www.discogs.com/release/35789872"
+    }
+   ],
    "address": "3614A Taraval St, San Francisco, CA 94116",
    "phone": ""
   },
@@ -211,7 +222,14 @@
    "lat": 37.772,
    "lon": -122.433,
    "visited": "",
-   "records": [],
+   "records": [
+    {
+     "artist": "Jay-Z",
+     "title": "In My Lifetime",
+     "detail": "1995 · US · 12\" promo",
+     "url": "https://www.discogs.com/release/1082715"
+    }
+   ],
    "address": "687 Haight St, San Francisco, CA 94117",
    "phone": ""
   },
@@ -332,7 +350,11 @@
      "title": "Quicksilver Messenger Service",
      "detail": "1968 · US",
      "url": "https://www.discogs.com/release/3020865"
-    },
+    }
+   ],
+   "address": "6408 Selma Ave, Los Angeles, CA 90028",
+   "phone": "(323) 464-7757",
+   "more": [
     {
      "artist": "Quicksilver Messenger Service",
      "title": "Happy Trails",
@@ -357,9 +379,7 @@
      "detail": "1970 · US",
      "url": "https://www.discogs.com/release/1434005"
     }
-   ],
-   "address": "6408 Selma Ave, Los Angeles, CA 90028",
-   "phone": "(323) 464-7757"
+   ]
   },
   {
    "id": "record-safari",
@@ -389,7 +409,11 @@
      "title": "Rhapsody In White",
      "detail": "1974 · France",
      "url": "https://www.discogs.com/release/1055584"
-    },
+    }
+   ],
+   "address": "3222 Los Feliz Blvd, Los Angeles, CA 90039",
+   "phone": "",
+   "more": [
     {
      "artist": "The Deele",
      "title": "Eyes Of A Stranger",
@@ -420,9 +444,7 @@
      "detail": "1969 · US",
      "url": "https://www.discogs.com/release/4786277"
     }
-   ],
-   "address": "3222 Los Feliz Blvd, Los Angeles, CA 90039",
-   "phone": ""
+   ]
   },
   {
    "id": "as-the-record-turns",
@@ -485,7 +507,11 @@
      "title": "Rubber Soul",
      "detail": "1966 · US",
      "url": "https://www.discogs.com/release/3022467"
-    },
+    }
+   ],
+   "address": "1906 Cypress Ave, Los Angeles, CA 90065",
+   "phone": "(323) 332-2312",
+   "more": [
     {
      "artist": "Hubert Laws",
      "title": "Land Of Passion",
@@ -498,9 +524,7 @@
      "detail": "1983 · France",
      "url": "https://www.discogs.com/release/2550742"
     }
-   ],
-   "address": "1906 Cypress Ave, Los Angeles, CA 90065",
-   "phone": "(323) 332-2312"
+   ]
   },
   {
    "id": "gimme-gimme-records",
@@ -563,20 +587,6 @@
    "phone": ""
   },
   {
-   "id": "arroyo",
-   "name": "Arroyo Records",
-   "city": "Los Angeles",
-   "country": "USA",
-   "region": "Los Angeles",
-   "area": "Highland Park",
-   "lat": 34.12,
-   "lon": -118.205,
-   "visited": "",
-   "records": [],
-   "address": "5123 1/2 York Blvd, Los Angeles, CA 90042",
-   "phone": ""
-  },
-  {
    "id": "lucky-records",
    "name": "Lucky Records",
    "city": "Miami",
@@ -618,7 +628,11 @@
      "title": "Belpaese 003",
      "detail": "2019 · Italy",
      "url": "https://www.discogs.com/release/13111312"
-    },
+    }
+   ],
+   "address": "Via San Gallo 67R, Florence 50129",
+   "phone": "+39 320 339 1362",
+   "more": [
     {
      "artist": "Belpaese",
      "title": "Belpaese 004",
@@ -673,9 +687,7 @@
      "detail": "2025 · Italy",
      "url": "https://www.discogs.com/release/33261849"
     }
-   ],
-   "address": "Via San Gallo 67R, Florence 50129",
-   "phone": "+39 320 339 1362"
+   ]
   },
   {
    "id": "discos-paradiso",
@@ -696,12 +708,6 @@
     },
     {
      "artist": "Le Knight Club",
-     "title": "Santa Claus / Holiday On Ice",
-     "detail": "1997 · France",
-     "url": "https://www.discogs.com/release/7677"
-    },
-    {
-     "artist": "Le Knight Club",
      "title": "Troobadoor / Mirage",
      "detail": "1998 · France",
      "url": "https://www.discogs.com/release/7679"
@@ -714,7 +720,15 @@
     }
    ],
    "address": "Carrer de Ferlandina 39, Barcelona 08001",
-   "phone": "+34 933 29 64 40"
+   "phone": "+34 933 29 64 40",
+   "more": [
+    {
+     "artist": "Le Knight Club",
+     "title": "Santa Claus / Holiday On Ice",
+     "detail": "1997 · France",
+     "url": "https://www.discogs.com/release/7677"
+    }
+   ]
   },
   {
    "id": "tvinyl",
@@ -747,6 +761,39 @@
     }
    ],
    "address": "",
+   "phone": ""
+  },
+  {
+   "id": "on-maritime-melrose",
+   "name": "On Maritime",
+   "city": "Los Angeles",
+   "country": "USA",
+   "region": "Los Angeles",
+   "area": "Melrose / Fairfax",
+   "lat": 34.0837,
+   "lon": -118.3557,
+   "visited": "",
+   "records": [
+    {
+     "artist": "Guy",
+     "title": "Guy",
+     "detail": "1988 · US",
+     "url": "https://www.discogs.com/release/969242"
+    },
+    {
+     "artist": "Isaac Hayes",
+     "title": "New Horizon",
+     "detail": "1977 · US",
+     "url": "https://www.discogs.com/release/243614"
+    },
+    {
+     "artist": "Tyrone Davis",
+     "title": "In The Mood With Tyrone Davis",
+     "detail": "1979 · US",
+     "url": "https://www.discogs.com/release/2443398"
+    }
+   ],
+   "address": "7578 Melrose Ave, Los Angeles, CA 90046",
    "phone": ""
   }
  ]
