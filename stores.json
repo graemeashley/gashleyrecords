@@ -235,8 +235,27 @@
    "lat": 34.099,
    "lon": -118.329,
    "visited": "",
-   "note": "",
-   "records": [],
+   "note": "Deep on original rock pressings. Condition isn't always great, but there are tons of crates to dig through. If you want a rock record, they've probably got it.",
+   "records": [
+    {
+     "artist": "Vanilla Fudge",
+     "title": "Renaissance",
+     "detail": "ATCO · 1968",
+     "url": "https://www.discogs.com/master/66343-Vanilla-Fudge-Renaissance"
+    },
+    {
+     "artist": "Santana",
+     "title": "Abraxas",
+     "detail": "Columbia · 1970",
+     "url": "https://www.discogs.com/master/31598-Santana-Abraxas"
+    },
+    {
+     "artist": "Quicksilver Messenger Service",
+     "title": "A few of their LPs",
+     "detail": "Capitol · late 60s",
+     "url": "https://www.discogs.com/artist/335811-Quicksilver-Messenger-Service"
+    }
+   ],
    "address": "6408 Selma Ave, Los Angeles, CA 90028",
    "phone": "(323) 464-7757"
   },
@@ -250,8 +269,39 @@
    "lat": 34.117,
    "lon": -118.262,
    "visited": "",
-   "note": "",
-   "records": [],
+   "note": "Soul, boogie and classic rock all in the same crates. Bobby Bland and Breakwater went home with Astral Weeks.",
+   "records": [
+    {
+     "artist": "Bobby Bland",
+     "title": "Dreamer",
+     "detail": "ABC Dunhill · 1974",
+     "url": "https://www.discogs.com/master/182740-Bobby-Bland-Dreamer"
+    },
+    {
+     "artist": "Van Morrison",
+     "title": "Astral Weeks",
+     "detail": "Warner Bros. · 1968",
+     "url": "https://www.discogs.com/master/14541-Van-Morrison-Astral-Weeks"
+    },
+    {
+     "artist": "Love Unlimited Orchestra",
+     "title": "Rhapsody In White",
+     "detail": "20th Century · 1974",
+     "url": "https://www.discogs.com/master/37581-The-Love-Unlimited-Orchestra-Arranged-Conducted-By-Barry-White-Rhapsody-In-White"
+    },
+    {
+     "artist": "The Deele",
+     "title": "Eyes Of A Stranger",
+     "detail": "Solar · 1987",
+     "url": "https://www.discogs.com/master/166398-The-Deele-Eyes-Of-A-Stranger"
+    },
+    {
+     "artist": "Breakwater",
+     "title": "Breakwater",
+     "detail": "Arista · 1978",
+     "url": "https://www.discogs.com/master/110469-Breakwater-Breakwater"
+    }
+   ],
    "address": "3222 Los Feliz Blvd, Los Angeles, CA 90039",
    "phone": ""
   },
@@ -265,8 +315,27 @@
    "lat": 34.099,
    "lon": -118.335,
    "visited": "",
-   "note": "",
-   "records": [],
+   "note": "It's all first presses, in mint or near-mint condition. Come here for the copy you want to keep forever.",
+   "records": [
+    {
+     "artist": "The Jimi Hendrix Experience",
+     "title": "Electric Ladyland",
+     "detail": "Reprise · 1968 · first press",
+     "url": "https://www.discogs.com/master/24535-The-Jimi-Hendrix-Experience-Electric-Ladyland"
+    },
+    {
+     "artist": "One Way featuring Al Hudson",
+     "title": "One Way featuring Al Hudson",
+     "detail": "MCA · 1979 · with \"You Can Do It\"",
+     "url": "https://www.discogs.com/master/122509-One-Way-Featuring-Al-Hudson-One-Way-Featuring-Al-Hudson"
+    },
+    {
+     "artist": "Jerry Garcia",
+     "title": "Garcia (Compliments)",
+     "detail": "Round Records · 1974 · first press",
+     "url": "https://www.discogs.com/master/250746-Jerry-Garcia-Garcia"
+    }
+   ],
    "address": "6727 3/8 Hollywood Blvd, Los Angeles, CA 90028",
    "phone": "(323) 251-4895"
   },
@@ -280,25 +349,29 @@
    "lat": 34.095,
    "lon": -118.226,
    "visited": "",
-   "note": "",
-   "records": [],
+   "note": "A record store, bar and venue in one. Modern LA funk sits right next to Dead live records and '60s originals.",
+   "records": [
+    {
+     "artist": "Dâm-Funk",
+     "title": "A Stones Throw LP",
+     "detail": "Stones Throw",
+     "url": "https://www.discogs.com/artist/888250"
+    },
+    {
+     "artist": "Grateful Dead",
+     "title": "Steal Your Face",
+     "detail": "Grateful Dead Records · 1976",
+     "url": "https://www.discogs.com/master/18527-Grateful-Dead-Steal-Your-Face"
+    },
+    {
+     "artist": "The Beatles",
+     "title": "Rubber Soul",
+     "detail": "Capitol · original stereo pressing",
+     "url": "https://www.discogs.com/master/45526-The-Beatles-Rubber-Soul"
+    }
+   ],
    "address": "1906 Cypress Ave, Los Angeles, CA 90065",
    "phone": "(323) 332-2312"
-  },
-  {
-   "id": "agora-records",
-   "name": "Agora Records",
-   "city": "Los Angeles",
-   "country": "USA",
-   "region": "Los Angeles",
-   "area": "Downtown",
-   "lat": 34.035,
-   "lon": -118.235,
-   "visited": "",
-   "note": "",
-   "records": [],
-   "address": "",
-   "phone": ""
   },
   {
    "id": "gimme-gimme-records",
