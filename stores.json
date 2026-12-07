@@ -1,62 +1,6 @@
 {
  "stores": [
   {
-   "id": "zaharias",
-   "name": "Zaharias",
-   "city": "Athens",
-   "country": "Greece",
-   "area": "Monastiraki / Psiri",
-   "lat": 37.977,
-   "lon": 23.724,
-   "visited": "",
-   "records": [],
-   "region": "Athens",
-   "address": "Ifestou 20, Monastiraki, Athens 105 55",
-   "phone": "+30 210 324 5035"
-  },
-  {
-   "id": "diskadiko",
-   "name": "Diskadiko",
-   "city": "Athens",
-   "country": "Greece",
-   "area": "Monastiraki / Psiri",
-   "lat": 37.977,
-   "lon": 23.725,
-   "visited": "",
-   "records": [],
-   "region": "Athens",
-   "address": "Agias Eleousis 5, Psiri, Athens",
-   "phone": ""
-  },
-  {
-   "id": "discobole",
-   "name": "Discobole",
-   "city": "Athens",
-   "country": "Greece",
-   "area": "Exarchia",
-   "lat": 37.9846,
-   "lon": 23.7338,
-   "visited": "",
-   "records": [],
-   "region": "Athens",
-   "address": "Charilaou Trikoupi 24, Exarchia, Athens 106 79",
-   "phone": "+30 210 381 7632"
-  },
-  {
-   "id": "mr-vinylios",
-   "name": "Mr Vinylios",
-   "city": "Athens",
-   "country": "Greece",
-   "area": "Monastiraki / Psiri",
-   "lat": 37.978,
-   "lon": 23.724,
-   "visited": "",
-   "records": [],
-   "region": "Athens",
-   "address": "Ifestou 24, Monastiraki, Athens 105 55",
-   "phone": "+30 210 331 2813"
-  },
-  {
    "id": "joint-custody",
    "name": "Joint Custody",
    "city": "Washington DC",
@@ -276,7 +220,20 @@
    "lat": 38.108,
    "lon": -122.569,
    "visited": "",
-   "records": [],
+   "records": [
+    {
+     "artist": "Grateful Dead",
+     "title": "Europe '72",
+     "detail": "1972 · US",
+     "url": "https://www.discogs.com/release/1297570"
+    },
+    {
+     "artist": "The Jimi Hendrix Experience",
+     "title": "Axis: Bold As Love",
+     "detail": "1968 · US",
+     "url": "https://www.discogs.com/release/3050120"
+    }
+   ],
    "address": "1211 Grant Ave, Novato, CA 94945",
    "phone": "(415) 897-2892"
   },
@@ -290,7 +247,26 @@
    "lat": 37.8,
    "lon": -122.408,
    "visited": "",
-   "records": [],
+   "records": [
+    {
+     "artist": "Shannon",
+     "title": "Let The Music Play",
+     "detail": "1984 · US",
+     "url": "https://www.discogs.com/release/5486925"
+    },
+    {
+     "artist": "Tom Browne",
+     "title": "Yours Truly",
+     "detail": "1981 · US",
+     "url": "https://www.discogs.com/release/217206"
+    },
+    {
+     "artist": "Freda Payne",
+     "title": "Band Of Gold",
+     "detail": "1970 · US",
+     "url": "https://www.discogs.com/release/2525992"
+    }
+   ],
    "address": "",
    "phone": ""
   },
@@ -596,7 +572,14 @@
    "lat": 25.801,
    "lon": -80.199,
    "visited": "",
-   "records": [],
+   "records": [
+    {
+     "artist": "Nu Shooz",
+     "title": "I Can't Wait",
+     "detail": "1986 · US · 12\"",
+     "url": "https://www.discogs.com/release/651067"
+    }
+   ],
    "address": "143 NW 23rd St, Miami, FL 33127",
    "phone": "(833) 735-5929"
   },
@@ -795,6 +778,33 @@
    ],
    "address": "7578 Melrose Ave, Los Angeles, CA 90046",
    "phone": ""
+  },
+  {
+   "id": "record-house",
+   "name": "Record House",
+   "city": "Athens",
+   "country": "Greece",
+   "area": "Nea Smyrni",
+   "lat": 37.9447,
+   "lon": 23.7135,
+   "visited": "",
+   "records": [
+    {
+     "artist": "Madonna",
+     "title": "True Blue",
+     "detail": "1986 · Greece",
+     "url": "https://www.discogs.com/release/1925649"
+    },
+    {
+     "artist": "INXS",
+     "title": "Kick",
+     "detail": "1987 · Greece",
+     "url": "https://www.discogs.com/release/1215308"
+    }
+   ],
+   "region": "Athens",
+   "address": "Omirou 46, Nea Smyrni 171 21",
+   "phone": "+30 210 933 5466"
   }
  ]
 }
