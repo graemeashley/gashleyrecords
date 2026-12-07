@@ -70,8 +70,39 @@
    "lat": 38.917,
    "lon": -77.036,
    "visited": "",
-   "note": "",
-   "records": [],
+   "note": "Deep on boogie, electro and '70s soul, from 12-inches to LPs.",
+   "records": [
+    {
+     "artist": "Sharon Redd",
+     "title": "Sharon Redd",
+     "detail": "Prelude · 1980",
+     "url": "https://www.discogs.com/master/36906-Sharon-Redd-Sharon-Redd"
+    },
+    {
+     "artist": "The Controllers",
+     "title": "Stay",
+     "detail": "MCA · 1986",
+     "url": "https://www.discogs.com/master/219146-The-Controllers-Stay"
+    },
+    {
+     "artist": "Connie",
+     "title": "Funky Little Beat",
+     "detail": "Sunnyview · 1985",
+     "url": "https://www.discogs.com/master/44667-Connie-Funky-Little-Beat"
+    },
+    {
+     "artist": "The Softones",
+     "title": "The Softones",
+     "detail": "Avco · 1973",
+     "url": "https://www.discogs.com/master/707666-The-Softones-The-Softones"
+    },
+    {
+     "artist": "Cameo",
+     "title": "I Just Want To Be",
+     "detail": "Chocolate City · 1979",
+     "url": "https://www.discogs.com/master/271552-Cameo-I-Just-Want-To-Be"
+    }
+   ],
    "address": "1530 U St NW, Washington, DC 20009",
    "phone": "(202) 643-8614"
   },
@@ -100,8 +131,27 @@
    "lat": 42.358,
    "lon": -71.065,
    "visited": "",
-   "note": "",
-   "records": [],
+   "note": "Hand-picked soul, disco and Bay Area rap. Small shop, but every record counts.",
+   "records": [
+    {
+     "artist": "Spinners",
+     "title": "Spinners",
+     "detail": "Atlantic · 1973",
+     "url": "https://www.discogs.com/master/149115-Spinners-Spinners"
+    },
+    {
+     "artist": "The Trammps",
+     "title": "Trammps",
+     "detail": "Golden Fleece · 1975",
+     "url": "https://www.discogs.com/master/91380-Trammps-Trammps"
+    },
+    {
+     "artist": "E-40",
+     "title": "Tha Hall Of Game",
+     "detail": "Jive · 1996",
+     "url": "https://www.discogs.com/master/93303-E-40-Tha-Hall-Of-Game"
+    }
+   ],
    "address": "24 Joy St, Boston, MA",
    "phone": ""
   },
@@ -115,8 +165,27 @@
    "lat": 37.776,
    "lon": -122.431,
    "visited": "",
-   "note": "",
-   "records": [],
+   "note": "Strong on jazz-funk and soul. Donald Byrd, The Blackbyrds and Isaac Hayes all came from one trip.",
+   "records": [
+    {
+     "artist": "Donald Byrd",
+     "title": "Black Byrd",
+     "detail": "Blue Note · 1973",
+     "url": "https://www.discogs.com/master/38881-Donald-Byrd-Black-Byrd"
+    },
+    {
+     "artist": "The Blackbyrds",
+     "title": "Action",
+     "detail": "Fantasy · 1977",
+     "url": "https://www.discogs.com/master/133180-The-Blackbyrds-Action"
+    },
+    {
+     "artist": "Isaac Hayes",
+     "title": "Hot Buttered Soul",
+     "detail": "Enterprise · 1969",
+     "url": "https://www.discogs.com/master/52968-Isaac-Hayes-Hot-Buttered-Soul"
+    }
+   ],
    "address": "701 Fillmore St, San Francisco, CA 94117",
    "phone": "(415) 660-8779"
   },
@@ -160,8 +229,27 @@
    "lat": 37.906,
    "lon": -122.546,
    "visited": "",
-   "note": "",
-   "records": [],
+   "note": "Soul sitting right next to country. Deniece Williams, Rose Royce and Chet Atkins in one stack.",
+   "records": [
+    {
+     "artist": "Deniece Williams",
+     "title": "My Melody",
+     "detail": "Columbia · 1981",
+     "url": "https://www.discogs.com/master/30066-Deniece-Williams-My-Melody"
+    },
+    {
+     "artist": "Rose Royce",
+     "title": "In Full Bloom",
+     "detail": "Whitfield · 1977",
+     "url": "https://www.discogs.com/master/111756-Rose-Royce-In-Full-Bloom"
+    },
+    {
+     "artist": "Chet Atkins",
+     "title": "",
+     "detail": "",
+     "url": "https://www.discogs.com/search?q=Chet+Atkins&type=artist"
+    }
+   ],
    "address": "31 Sunnyside Ave #5, Mill Valley, CA 94941",
    "phone": ""
   },
@@ -269,7 +357,7 @@
    "lat": 34.117,
    "lon": -118.262,
    "visited": "",
-   "note": "Soul, boogie and classic rock all in the same crates. Bobby Bland and Breakwater went home with Astral Weeks.",
+   "note": "Soul, boogie, rock and rap all in the same crates. Bobby Bland next to 2Pac next to Love.",
    "records": [
     {
      "artist": "Bobby Bland",
@@ -300,6 +388,24 @@
      "title": "Breakwater",
      "detail": "Arista · 1978",
      "url": "https://www.discogs.com/master/110469-Breakwater-Breakwater"
+    },
+    {
+     "artist": "2Pac",
+     "title": "Strictly 4 My N.I.G.G.A.Z...",
+     "detail": "Interscope · 1993",
+     "url": "https://www.discogs.com/master/84774-2Pac-Strictly-4-My-NIGGAZ"
+    },
+    {
+     "artist": "Red Hot Chili Peppers",
+     "title": "Freaky Styley",
+     "detail": "EMI America · 1985",
+     "url": "https://www.discogs.com/master/19629-The-Red-Hot-Chili-Peppers-Freaky-Styley"
+    },
+    {
+     "artist": "Love",
+     "title": "Four Sail",
+     "detail": "Elektra · 1969",
+     "url": "https://www.discogs.com/master/6273-Love-Four-Sail"
     }
    ],
    "address": "3222 Los Feliz Blvd, Los Angeles, CA 90039",
@@ -349,7 +455,7 @@
    "lat": 34.095,
    "lon": -118.226,
    "visited": "",
-   "note": "A record store, bar and venue in one. Modern LA funk sits right next to Dead live records and '60s originals.",
+   "note": "A record store, bar and venue in one. Everything from Dâm-Funk and Hubert Laws to the Dead, the Beatles and Madonna.",
    "records": [
     {
      "artist": "Dâm-Funk",
@@ -368,6 +474,18 @@
      "title": "Rubber Soul",
      "detail": "Capitol · original stereo pressing",
      "url": "https://www.discogs.com/master/45526-The-Beatles-Rubber-Soul"
+    },
+    {
+     "artist": "Hubert Laws",
+     "title": "Land Of Passion",
+     "detail": "Columbia · 1979",
+     "url": "https://www.discogs.com/master/227033-Hubert-Laws-Land-Of-Passion"
+    },
+    {
+     "artist": "Madonna",
+     "title": "Madonna",
+     "detail": "Sire · 1983",
+     "url": "https://www.discogs.com/master/5319-Madonna-Madonna"
     }
    ],
    "address": "1906 Cypress Ave, Los Angeles, CA 90065",
@@ -383,8 +501,21 @@
    "lat": 34.112,
    "lon": -118.19,
    "visited": "",
-   "note": "",
-   "records": [],
+   "note": "Boogie and '70s soul in the bins. The B.B. & Q. Band and Willie Hutch came home from one visit.",
+   "records": [
+    {
+     "artist": "The B.B. & Q. Band",
+     "title": "The Brooklyn, Bronx & Queens Band",
+     "detail": "Capitol · 1981",
+     "url": "https://www.discogs.com/artist/39727-The-Brooklyn-Bronx-Queens-Band"
+    },
+    {
+     "artist": "Willie Hutch",
+     "title": "Fully Exposed",
+     "detail": "Motown · 1973",
+     "url": "https://www.discogs.com/master/138952-Willie-Hutch-Fully-Exposed"
+    }
+   ],
    "address": "5810 N Figueroa St, Los Angeles, CA 90042",
    "phone": ""
   },
@@ -398,8 +529,27 @@
    "lat": 34.111,
    "lon": -118.192,
    "visited": "",
-   "note": "",
-   "records": [],
+   "note": "So much stuff to dig through. Deep on soul, funk and boogie.",
+   "records": [
+    {
+     "artist": "Bobby Womack",
+     "title": "The Poet",
+     "detail": "Beverly Glen · 1981",
+     "url": "https://www.discogs.com/master/154559-Bobby-Womack-The-Poet"
+    },
+    {
+     "artist": "The Gap Band",
+     "title": "Early In The Morning",
+     "detail": "Total Experience · 1982",
+     "url": "https://www.discogs.com/master/132409-The-Gap-Band-Early-In-The-Morning"
+    },
+    {
+     "artist": "Enchantment",
+     "title": "Enchantment",
+     "detail": "Roadshow · 1976",
+     "url": "https://www.discogs.com/master/152741-Enchantment-Enchantment"
+    }
+   ],
    "address": "5506 Monte Vista St, Los Angeles, CA 90042",
    "phone": ""
   },
@@ -443,8 +593,15 @@
    "lat": 43.781,
    "lon": 11.257,
    "visited": "",
-   "note": "",
-   "records": [],
+   "note": "Italian edits and local dance labels.",
+   "records": [
+    {
+     "artist": "Belpaese",
+     "title": "Belpaese edits",
+     "detail": "Belpaese",
+     "url": "https://www.discogs.com/search?q=Belpaese&type=release"
+    }
+   ],
    "address": "Via San Gallo 67R, Florence 50129",
    "phone": "+39 320 339 1362"
   },
@@ -458,8 +615,21 @@
    "lat": 41.383,
    "lon": 2.165,
    "visited": "",
-   "note": "",
-   "records": [],
+   "note": "The spot for house and French touch 12-inches.",
+   "records": [
+    {
+     "artist": "I:Cube",
+     "title": "Disco Cubizm",
+     "detail": "Versatile · 1996",
+     "url": "https://www.discogs.com/master/75102-ICube-Disco-Cubizm"
+    },
+    {
+     "artist": "Le Knight Club",
+     "title": "",
+     "detail": "Crydamoure",
+     "url": "https://www.discogs.com/artist/3774-Le-Knight-Club"
+    }
+   ],
    "address": "Carrer de Ferlandina 39, Barcelona 08001",
    "phone": "+34 933 29 64 40"
   },
