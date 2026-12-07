@@ -87,12 +87,6 @@
     },
     {
      "artist": "The Softones",
-     "title": "Hey There Lonely Girl",
-     "detail": "1975 · US",
-     "url": "https://www.discogs.com/release/2734116"
-    },
-    {
-     "artist": "The Softones",
      "title": "The Softones",
      "detail": "1973 · Japan",
      "url": "https://www.discogs.com/release/7456849"
@@ -711,6 +705,12 @@
      "title": "Troobadoor / Mirage",
      "detail": "1998 · France",
      "url": "https://www.discogs.com/release/7679"
+    },
+    {
+     "artist": "My Mine",
+     "title": "Hypnotic Tango",
+     "detail": "2018 · US",
+     "url": "https://www.discogs.com/release/12891280"
     }
    ],
    "address": "Carrer de Ferlandina 39, Barcelona 08001",
@@ -744,12 +744,6 @@
      "title": "Alive",
      "detail": "2007 · France",
      "url": "https://www.discogs.com/release/902023"
-    },
-    {
-     "artist": "My Mine",
-     "title": "Hypnotic Tango",
-     "detail": "2018 · US",
-     "url": "https://www.discogs.com/release/12891280"
     }
    ],
    "address": "",
