@@ -409,7 +409,7 @@ footer .links a:hover{color:var(--paper);border-color:var(--orange2)}
   <div class="wrap">
     <div><b>G.ASHLEY Records</b><p>Los Angeles, by way of the Bay Area.</p></div>
     <div class="links">
-      <a href="https://www.discogs.com/user/mv_vinyl_co/collection" rel="noopener">Discogs collection</a><a href="https://www.mixcloud.com/graeme_/" rel="noopener">Mixcloud</a><a href="https://www.tiktok.com/@gashley_records" rel="noopener">TikTok</a><a href="https://soundcloud.com/gashley_records" rel="noopener">SoundCloud</a><a href="https://www.youtube.com/@gashleyrecords" rel="noopener">YouTube</a>
+      <a href="https://www.mixcloud.com/graeme_/" rel="noopener">Mixcloud</a><a href="https://www.tiktok.com/@gashley_records" rel="noopener">TikTok</a><a href="https://soundcloud.com/gashley_records" rel="noopener">SoundCloud</a><a href="https://www.youtube.com/@gashleyrecords" rel="noopener">YouTube</a>
     </div>
   </div>
 </footer>
@@ -549,23 +549,21 @@ fetch('stores.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(r.s
 </script>
 <script>
 {
-const USER='mv_vinyl_co';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const COLL=`https://www.discogs.com/user/${USER}/collection`;
 const row=document.getElementById('ncrow'),note=document.getElementById('ncnote');
 const draw=list=>{
-  row.innerHTML=list.map(r=>{const img=typeof r.img==='string'&&r.img.startsWith('https://i.discogs.com/')?`<img src="${esc(r.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:'';const href=typeof r.url==='string'&&r.url.startsWith('https://www.discogs.com/')?r.url:COLL;
+  row.innerHTML=list.map(r=>{const img=typeof r.img==='string'&&r.img.startsWith('https://i.discogs.com/')?`<img src="${esc(r.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:'';const href=typeof r.url==='string'&&r.url.startsWith('https://www.discogs.com/release/')?r.url:'#newcops';
     return `<a class="nc" href="${esc(href)}" target="_blank" rel="noopener"><div class="art"><i></i>${img}</div><b>${esc(r.artist)}</b><div class="ti">${esc(r.title)}</div><small>${esc([r.label,r.cat].filter(Boolean).join(' · '))}</small><div class="when">${esc(r.fmt||'')}</div></a>`}).join('');
 };
 const ribbon=list=>{const run=document.getElementById('ribbonrun');if(!run)return;
-  const one=list.map(r=>{const img=typeof r.img==='string'&&r.img.startsWith('https://i.discogs.com/')?`<img src="${esc(r.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(document.createElement('i'))">`:'<i></i>';const href=typeof r.url==='string'&&r.url.startsWith('https://www.discogs.com/')?r.url:COLL;
+  const one=list.map(r=>{const img=typeof r.img==='string'&&r.img.startsWith('https://i.discogs.com/')?`<img src="${esc(r.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(document.createElement('i'))">`:'<i></i>';const href=typeof r.url==='string'&&r.url.startsWith('https://www.discogs.com/release/')?r.url:'#newcops';
     return `<a class="rc" href="${esc(href)}" target="_blank" rel="noopener">${img}<b>${esc(r.artist)}</b><span>${esc(r.title)}</span></a>`}).join('');
   run.innerHTML=one;document.getElementById('ribbon').hidden=false;
   const tr=run.parentElement,pv=document.getElementById('rprev'),nx=document.getElementById('rnext');
   const upd=()=>{pv.disabled=tr.scrollLeft<=2;nx.disabled=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-2};
   pv.onclick=()=>tr.scrollBy({left:-tr.clientWidth*.8,behavior:'smooth'});nx.onclick=()=>tr.scrollBy({left:tr.clientWidth*.8,behavior:'smooth'});
   tr.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()};
-const status=msg=>{note.textContent=msg+' ';const a=document.createElement('a');a.href=COLL;a.target='_blank';a.rel='noopener';a.textContent='See the full collection on Discogs';note.append(a)};
+const status=msg=>{note.textContent=msg};
 row.innerHTML=Array.from({length:6},()=>'<div class="nc nc-wait" aria-hidden="true"><div class="art"><i></i></div><b>&nbsp;</b><div class="ti">&nbsp;</div></div>').join('');
 const getJSON=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(j=>Array.isArray(j.records)&&j.records.length?j:Promise.reject('empty'));
 getJSON('/api/newcops').catch(()=>getJSON('newcops.json')).then(j=>{const list=Array.isArray(j.records)?j.records:[];if(!list.length)return Promise.reject('empty');draw(list);ribbon(list);status('Newest first.')}).catch(()=>{row.innerHTML='';status('New Cops will be back shortly.')});

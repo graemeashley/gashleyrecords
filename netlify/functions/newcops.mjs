@@ -1,7 +1,12 @@
 // New Cops: the 12 most recent additions to Graeme's Discogs collection.
 // Runs on Netlify, so the Discogs token (DISCOGS_TOKEN, set in Netlify's
 // environment variables) never reaches the browser.
-const USER = "mv_vinyl_co";
+// The username is looked up from the token, so it never appears in this code.
+let USER = null;
+const HEADERS = (token) => ({
+  Authorization: `Discogs token=${token}`,
+  "User-Agent": "GAshleyRecordsSite/1.0 +https://gashleyrecords.com",
+});
 
 const clean = (name) => String(name || "").replace(/ \(\d+\)$/, "").replace(/\*$/, "");
 
@@ -11,13 +16,14 @@ export default async () => {
     return Response.json({ error: "DISCOGS_TOKEN is not set" }, { status: 500 });
   }
 
-  const url = `https://api.discogs.com/users/${USER}/collection/folders/0/releases?sort=added&sort_order=desc&per_page=12`;
-  const res = await fetch(url, {
-    headers: {
-      Authorization: `Discogs token=${token}`,
-      "User-Agent": "GAshleyRecordsSite/1.0 +https://gashleyrecords.com",
-    },
-  });
+  if (!USER) {
+    const who = await fetch("https://api.discogs.com/oauth/identity", { headers: HEADERS(token) });
+    if (!who.ok) return Response.json({ error: `Discogs answered ${who.status}` }, { status: 502 });
+    USER = (await who.json()).username;
+  }
+
+  const url = `https://api.discogs.com/users/${encodeURIComponent(USER)}/collection/folders/0/releases?sort=added&sort_order=desc&per_page=12`;
+  const res = await fetch(url, { headers: HEADERS(token) });
 
   if (!res.ok) {
     return Response.json({ error: `Discogs answered ${res.status}` }, { status: 502 });
