@@ -1,6 +1,6 @@
 // Temporary: finds specific records in the collection so the dig map can link the exact copies.
 // Returns only matches for the fixed searches below. Will be removed right after use.
-const Q = ["Barrington Levy", "Satta", "Island Issues", "Freaked", "Nica", "Robot", "Calyn"];
+const Q = ["Madrid", "Issues"];
 export default async () => {
   const token = Netlify.env.get("DISCOGS_TOKEN");
   const H = { Authorization: `Discogs token=${token}`, "User-Agent": "GAshleyRecordsSite/1.0" };

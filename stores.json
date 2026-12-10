@@ -822,9 +822,30 @@
    "lat": 40.4232,
    "lon": -3.7049,
    "visited": "",
-   "records": [],
+   "records": [
+    {
+     "artist": "Barrington Levy",
+     "title": "Place Too Dark",
+     "detail": "2024 reissue · Jah Life",
+     "url": "https://www.discogs.com/release/29711263"
+    },
+    {
+     "artist": "Wayne Jarrett",
+     "title": "Satta Dread Showcase",
+     "detail": "2025 · Jah Life",
+     "url": "https://www.discogs.com/release/33731898"
+    }
+   ],
    "address": "Corredera Baja de San Pablo 34, Madrid 28004",
-   "phone": ""
+   "phone": "",
+   "more": [
+    {
+     "artist": "Mat/Matix",
+     "title": "Freaked In Private",
+     "detail": "2017 · 12\"",
+     "url": "https://www.discogs.com/release/11062222"
+    }
+   ]
   },
   {
    "id": "ater-cosmo",
@@ -836,7 +857,26 @@
    "lat": 40.4214,
    "lon": -3.7044,
    "visited": "",
-   "records": [],
+   "records": [
+    {
+     "artist": "Nica",
+     "title": "Nica's Dream",
+     "detail": "2000 · 10\"",
+     "url": "https://www.discogs.com/release/984578"
+    },
+    {
+     "artist": "Alexander Robotnick",
+     "title": "Love Robot / Robot Love",
+     "detail": "2001 · 12\"",
+     "url": "https://www.discogs.com/release/98965"
+    },
+    {
+     "artist": "Calyn Tsukishima",
+     "title": "Stay",
+     "detail": "2000 · 12\" white label",
+     "url": "https://www.discogs.com/release/10363992"
+    }
+   ],
    "address": "Calle de la Puebla 9, Madrid 28004",
    "phone": ""
   }
