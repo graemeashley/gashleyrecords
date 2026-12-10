@@ -825,6 +825,20 @@
    "records": [],
    "address": "Corredera Baja de San Pablo 34, Madrid 28004",
    "phone": ""
+  },
+  {
+   "id": "ater-cosmo",
+   "name": "Ater Cosmo",
+   "city": "Madrid",
+   "country": "Spain",
+   "region": "Madrid",
+   "area": "Malasaña",
+   "lat": 40.4214,
+   "lon": -3.7044,
+   "visited": "",
+   "records": [],
+   "address": "Calle de la Puebla 9, Madrid 28004",
+   "phone": ""
   }
  ]
 }
