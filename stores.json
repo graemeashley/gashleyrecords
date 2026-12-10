@@ -811,6 +811,20 @@
    "region": "Athens",
    "address": "Omirou 46, Nea Smyrni 171 21",
    "phone": "+30 210 933 5466"
+  },
+  {
+   "id": "recycled-music-center",
+   "name": "Recycled Music Center & Friperie",
+   "city": "Madrid",
+   "country": "Spain",
+   "region": "Madrid",
+   "area": "Malasaña",
+   "lat": 40.4232,
+   "lon": -3.7049,
+   "visited": "",
+   "records": [],
+   "address": "Corredera Baja de San Pablo 34, Madrid 28004",
+   "phone": ""
   }
  ]
 }
