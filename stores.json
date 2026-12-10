@@ -885,6 +885,74 @@
    ],
    "address": "Calle de la Puebla 9, Madrid 28004",
    "phone": ""
+  },
+  {
+   "id": "kaloz-records",
+   "name": "Kalóz Records",
+   "area": "Palace Quarter (District VIII)",
+   "address": "Bródy Sándor u. 25, Budapest 1088",
+   "phone": "",
+   "lat": 47.4917,
+   "lon": 19.0642,
+   "records": [
+    {
+     "artist": "Omega",
+     "title": "Élő Omega",
+     "detail": "1972 · Pepita · LP, live",
+     "url": "https://www.discogs.com/release/9586559"
+    },
+    {
+     "artist": "Omega",
+     "title": "Gammapolis",
+     "detail": "1979 · Pepita · LP",
+     "url": "https://www.discogs.com/release/3431683"
+    }
+   ],
+   "city": "Budapest",
+   "country": "Hungary",
+   "region": "Budapest",
+   "visited": ""
+  },
+  {
+   "id": "mg-records",
+   "name": "MG Records lemezbolt",
+   "area": "District IX",
+   "address": "Üllői út 31, Budapest 1091",
+   "phone": "",
+   "lat": 47.4869,
+   "lon": 19.0661,
+   "records": [
+    {
+     "artist": "Boney M.",
+     "title": "Nightflight To Venus",
+     "detail": "1978 · Jugoton · LP",
+     "url": "https://www.discogs.com/release/8782228"
+    },
+    {
+     "artist": "Omega",
+     "title": "10000 Lépés",
+     "detail": "1982 · Krém · LP reissue",
+     "url": "https://www.discogs.com/release/1749952"
+    },
+    {
+     "artist": "Karthago",
+     "title": "Karthago",
+     "detail": "1981 · Pepita · LP",
+     "url": "https://www.discogs.com/release/2391527"
+    }
+   ],
+   "more": [
+    {
+     "artist": "Karthago",
+     "title": "Ezredforduló",
+     "detail": "1982 · Start · LP",
+     "url": "https://www.discogs.com/release/2094507"
+    }
+   ],
+   "city": "Budapest",
+   "country": "Hungary",
+   "region": "Budapest",
+   "visited": ""
   }
  ]
 }
