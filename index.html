@@ -31,6 +31,18 @@ p{margin:0}
 h1,h2,h3{font-family:"Jost","Futura","Century Gothic",sans-serif;margin:0;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
 h2{font-size:clamp(34px,4.6vw,56px);font-weight:500}
 h3{font-size:22px;font-weight:500;letter-spacing:-.01em}
+.rotw{background:var(--green);color:var(--greenink)}
+.rotwgrid{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.rotwcover{position:relative;display:block;aspect-ratio:1;max-width:340px;width:100%}
+.rotwcover img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;display:block;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.rotwrec{position:absolute;inset:4% -14% 4% 20%;border-radius:50%;background:radial-gradient(circle,var(--orange) 0 17%,#15120d 17.5% 100%);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.rotw .kicker{text-transform:uppercase;letter-spacing:.18em;font-size:13px;color:var(--mustard);font-weight:600}
+.rotw h2{color:var(--greenink);margin-top:10px}
+.rotwartist{font-size:clamp(20px,2.4vw,28px);margin-top:6px}
+.rotw .rotwsp{color:var(--greenink);border-color:var(--greenink)}
+#rotwplayer iframe{display:block;width:100%;max-width:520px;height:152px;border:0;border-radius:12px;margin-top:22px}
+.rotwmeta{color:var(--greensoft);margin:12px 0 26px;font-size:15px}
+@media (max-width:700px){.rotwgrid{grid-template-columns:1fr}.rotwcover{max-width:260px}}
 .band{padding-block:clamp(56px,7vw,112px);padding-left:max(5vw,20px);padding-right:max(5vw,20px)}
 .wrap{max-width:1200px;margin:0 auto}
 .lede{color:var(--soft);max-width:56ch;margin-top:14px;font-size:17px}
@@ -267,7 +279,7 @@ footer .links a:hover{color:var(--paper);border-color:var(--orange2)}
 <nav aria-label="Main">
   <a class="logo" href="#top">G.ASHLEY Records</a>
   <div class="links">
-    <a href="#mixes">Mixes</a><a href="#newcops">New Cops</a><a href="#socials">Socials</a><a href="#map">Dig map</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <a href="#rotw">Record of the Week</a><a href="#mixes">Mixes</a><a href="#newcops">New Cops</a><a href="#socials">Socials</a><a href="#map">Dig map</a><a href="#about">About</a><a href="#contact">Contact</a>
   </div>
 </nav>
 <div class="ribbon" id="ribbon" hidden>
@@ -303,6 +315,20 @@ footer .links a:hover{color:var(--paper);border-color:var(--orange2)}
   </div>
 </header>
 <div class="stripes" aria-hidden="true"></div>
+
+<section class="band rotw" id="rotw">
+  <div class="wrap rotwgrid">
+    <a class="rotwcover" id="rotwlink" href="#rotw" target="_blank" rel="noopener"><img id="rotwimg" alt="" hidden><span class="rotwrec" aria-hidden="true"></span></a>
+    <div class="rotwtext">
+      <p class="kicker" id="rotwweek">Record of the Week</p>
+      <h2 id="rotwtitle">When Love Finds You</h2>
+      <p class="rotwartist" id="rotwartist">Vince Gill</p>
+      <p class="rotwmeta" id="rotwmeta"></p>
+      <div class="ctas"><a class="btn hot" id="rotwbtn" href="#rotw" target="_blank" rel="noopener" hidden>See it on Discogs</a><a class="btn rotwsp" id="rotwsp" href="#rotw" target="_blank" rel="noopener" hidden>Listen on Spotify</a></div>
+      <div id="rotwplayer"></div>
+    </div>
+  </div>
+</section>
 
 <section class="band" id="mixes">
   <div class="wrap">
@@ -575,6 +601,20 @@ document.getElementById('ncprev').addEventListener('click',()=>step(-1));
 document.getElementById('ncnext').addEventListener('click',()=>step(1));
 row.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 }
+</script>
+<script>
+(async()=>{const $=id=>document.getElementById(id);
+const fmtWeek=w=>{const d=new Date(w+'T12:00:00');return isNaN(d)?'':' · Week of '+d.toLocaleDateString('en-US',{month:'short',day:'numeric'})};
+let d=null;try{const r=await fetch('/api/rotw');d=await r.json()}catch(e){}
+if(!d||!d.title){try{d=await (await fetch('/rotw.json')).json()}catch(e){return}}
+$('rotwtitle').textContent=d.title;$('rotwartist').textContent=d.artist||'';
+$('rotwweek').textContent='Record of the Week'+(d.week?fmtWeek(d.week):'');
+$('rotwmeta').textContent=[d.label,d.cat,d.year,d.fmt].filter(Boolean).join(' · ');
+if(d.img){const i=$('rotwimg');i.src=d.img;i.alt=`${d.artist} – ${d.title} cover`;i.hidden=false}
+if(typeof d.url==='string'&&d.url.startsWith('https://www.discogs.com/release/')){$('rotwlink').href=d.url;$('rotwbtn').href=d.url;$('rotwbtn').hidden=false}
+else{$('rotwlink').removeAttribute('href')}
+if(/^[A-Za-z0-9]{22}$/.test(d.spotify||'')){const u='https://open.spotify.com/album/'+d.spotify;$('rotwsp').href=u;$('rotwsp').hidden=false;
+$('rotwplayer').innerHTML=`<iframe src="https://open.spotify.com/embed/album/${d.spotify}?utm_source=generator&theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="${(d.title||'').replace(/"/g,'')} on Spotify"></iframe>`}})();
 </script>
 </body>
 </html>
